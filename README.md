@@ -57,7 +57,7 @@ If you want to contact me reach out via email/LinkedIn, or discord in case I kno
 
 ## Education / Work / Affiliations
 
-- **Instituo Federal Catarinense**  
+- **Instituto Federal Catarinense**  
   BCC Student
   Years: Started 2026
 
